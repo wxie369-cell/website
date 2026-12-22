@@ -1,0 +1,11 @@
+# 舊網站的網址都帶回首頁
+/about / 302
+/event.html / 302
+/camp / 302
+/program / 302
+/mentors / 302
+/mentors/* / 302
+/team / 302
+/posts / 302
+/recap / 302
+/register / 302

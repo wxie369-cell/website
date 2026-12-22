@@ -1,0 +1,8 @@
+{
+  // 這個名稱要和 Cloudflare 後台的專案名稱一樣，不一樣時部署會失敗
+  "name": "ycbs-website",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./public"
+  }
+}
