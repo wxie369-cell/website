@@ -51,9 +51,6 @@ h1{font-size:clamp(40px,6.1vw,84px);margin:8px 0 6px;white-space:nowrap}
 #heart{width:84%;margin:auto;aspect-ratio:2353/3251}.gl #heart img{opacity:0}
 .mark{position:absolute;width:74%;left:-7%;bottom:62px;filter:drop-shadow(0 16px 18px rgba(20,6,28,.65));pointer-events:none}
 .yr{position:absolute;width:24%;right:0;bottom:33%;pointer-events:none}
-.hint{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 14px;margin-top:8px;font-size:14px;color:var(--soft)}
-.hint button{min-height:44px;background:none;border:0;padding:0 4px;text-decoration:underline;text-underline-offset:4px;color:var(--ink)}
-html:not(.gl) .hint{visibility:hidden}
 
 .band{max-width:calc(1240px + 10vw);margin:auto;padding:clamp(96px,8vw,112px) var(--gut) 0}
 .intro{max-width:44em;margin:16px 0 30px;font-size:17px;text-shadow:0 1px 12px rgba(33,17,43,.9)}
@@ -194,7 +191,6 @@ footer a{margin-left:auto;min-height:44px;display:flex;align-items:center}
   .nav.open nav{display:flex}.nav nav a{padding:13px 18px;font-size:18px}.nav nav a[aria-current]{background:var(--mauve)}.pill{display:none}
   .hero{grid-template-columns:minmax(0,1fr);padding-top:88px;gap:14px;min-height:0}.art{order:-1;width:min(76%,42svh)}
   h1{font-size:clamp(38px,12.2vw,60px)}.lead{margin:14px 0 20px}.count{width:100%}.acts .btn:not(.small){flex:1}
-  .hint{width:max-content;max-width:calc(100vw - 32px);position:relative;left:50%;translate:-50% 0;font-size:13px}
   .steps{grid-template-columns:1fr;gap:0;padding:22px}.steps li{padding:0 0 20px 38px}.steps li:last-child{padding-bottom:0}
   .steps li::before,.steps li:last-child::before{left:9px;top:6px;bottom:-6px;right:auto;width:4px;height:auto}.steps li:last-child::before{display:none}.steps li::after{top:2px}
   .info,.faq{padding:22px 20px}.info dl{grid-template-columns:1fr;gap:16px}.fees{gap:8px}
