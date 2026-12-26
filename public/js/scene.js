@@ -3,7 +3,7 @@
 const cv = document.getElementById('scene'), fig = document.getElementById('heart');
 const gl = cv.getContext('webgl2', { antialias: false, alpha: false, powerPreference: 'low-power' });
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const api = window.SCENE = { paused: calm, toggle() { api.paused = !api.paused; api.kick(); return api.paused; }, kick() {} };
+const api = window.SCENE = { paused: calm, kick() {} };
 
 const FS = `#version 300 es
 precision highp float;

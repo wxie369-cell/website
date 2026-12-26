@@ -40,11 +40,6 @@ const press = (list, on) => list.forEach(b => b.setAttribute('aria-pressed', b =
   addEventListener('keydown', e => { if (e.key === 'Escape') { toggle(false); $('#detail').classList.remove('open'); } });
 }
 
-{
-  const b = $('#pause'), show = p => { b.textContent = p ? '播放動畫' : '暫停動畫'; b.setAttribute('aria-pressed', p); };
-  show(window.SCENE.paused); b.onclick = () => { show(window.SCENE.toggle()); dispatchEvent(new Event('scene-toggle')); };
-}
-
 /* 培養皿 */
 const dish = m => {
   if (m.photo) return `<span class="dish"><img src="${esc(m.photo)}" alt=""></span>`;
@@ -134,7 +129,6 @@ if (D.showTeam) {
   btn.forEach((b, i) => b.onclick = () => show(i));
   const io = new IntersectionObserver(es => { vis = es[0].isIntersecting; kick(); }); io.observe(cv);
   const ro = new ResizeObserver(() => { size(); kick(); }); ro.observe(cv);
-  addEventListener('scene-toggle', kick);
   size(); show(3);
 }
 }
